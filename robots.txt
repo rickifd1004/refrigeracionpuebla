@@ -1,0 +1,53 @@
+# Robots.txt para Refrigeración Europa - Reparación de Refrigeradores en Puebla
+# Dominio: refrigeracionenpuebla.com
+# Permitimos a todos los motores de búsqueda indexar nuestro sitio
+
+User-agent: *
+Allow: /
+Disallow: /img/
+Disallow: /css/
+Disallow: /js/
+
+# Tiempo de rastreo
+Crawl-delay: 5
+
+# Sitemap - indica la ubicación del sitemap
+Sitemap: https://refrigeracionenpuebla.com/sitemap.xml
+
+# Reglas específicas para Googlebot (principal motor)
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 3
+
+# Reglas para Bingbot
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 5
+
+# Reglas para Yahoo
+User-agent: Slurp
+Allow: /
+
+# Reglas para Yandex
+User-agent: Yandex
+Allow: /
+
+# Reglas para DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+# Bloquear bots maliciosos (opcional - aumenta seguridad)
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Mejorar indexación de páginas locales
+Host: https://refrigeracionenpuebla.com

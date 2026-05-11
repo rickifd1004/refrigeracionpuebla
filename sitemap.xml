@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:geo="http://www.google.com/geo/schemas/sitemap/1.0"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+    <!-- Página PRINCIPAL (Home) -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://refrigeracionenpuebla.com/img/hero-image.jpg</image:loc>
+            <image:title>Reparación de Refrigeradores en Puebla</image:title>
+            <image:caption>Técnico reparando refrigerador a domicilio en Puebla</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Sección SERVICIOS -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/#servicios</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Sección OPINIONES -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/#testimonios</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Sección COBERTURA PUEBLA -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/#cobertura</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Sección CONTACTO -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/#contacto</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- Servicios ESPECÍFICOS (para mejor SEO) -->
+    
+    <!-- Reparación de Refrigeradores Domésticos -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/servicios/reparacion-refrigeradores-domesticos</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Reparación de Refrigeradores Comerciales -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/servicios/reparacion-refrigeradores-comerciales</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Reparación de Congeladores -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/servicios/reparacion-congeladores</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <!-- ZONAS DE COBERTURA ESPECÍFICAS (SEO Local - MUY IMPORTANTE) -->
+    
+    <!-- Puebla Centro -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/cobertura/puebla-centro</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+        <geo:geo>
+            <geo:format>lat-long</geo:format>
+            <geo:location>19.0413 -98.2062</geo:location>
+        </geo:geo>
+    </url>
+
+    <!-- Angelópolis -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/cobertura/angelopolis</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <!-- Cholula -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/cobertura/cholula</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <!-- Cuautlancingo -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/cobertura/cuautlancingo</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <!-- Atlixco -->
+    <url>
+        <loc>https://refrigeracionenpuebla.com/cobertura/atlixco</loc>
+        <lastmod>2026-05-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+</urlset>
